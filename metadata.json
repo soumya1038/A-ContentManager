@@ -1,0 +1,6 @@
+{
+  "name": "Amazon Seller Central — A+ Content Manager",
+  "description": "Authentic Amazon A+ Content Manager and Studio with all 17 Standard, Brand Story, and Premium A+ modules, drag-and-drop layout builder, asset library, desktop/mobile preview, ASIN assignment, and publishing approval workflow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
